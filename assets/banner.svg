@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Дневник Rameev 1.3</title>
+  <desc id="desc">Расписание, оценки и задания в одном приложении</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b15"/><stop offset=".52" stop-color="#101c3a"/><stop offset="1" stop-color="#122b62"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#4da3ff" stop-opacity=".48"/><stop offset="1" stop-color="#4da3ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#74d6ff"/><stop offset="1" stop-color="#657cff"/></linearGradient>
+  </defs>
+  <rect width="1500" height="500" rx="42" fill="url(#bg)"/>
+  <circle cx="1170" cy="200" r="360" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#line)" stroke-opacity=".4" stroke-width="3">
+    <path d="M840 70h210q26 0 26 26v48q0 26 26 26h240"/><path d="M850 250h155q26 0 26 26v75q0 26 26 26h285"/>
+    <circle cx="840" cy="70" r="8" fill="#74d6ff"/><circle cx="1342" cy="170" r="8" fill="#74d6ff"/><circle cx="850" cy="250" r="8" fill="#74d6ff"/>
+  </g>
+  <rect x="90" y="116" width="10" height="270" rx="5" fill="url(#line)"/>
+  <text x="142" y="220" fill="#f5f8ff" font-family="Arial,sans-serif" font-size="68" font-weight="700">Дневник Rameev</text>
+  <text x="146" y="282" fill="#8fcaff" font-family="Arial,sans-serif" font-size="27" letter-spacing="3">ВЕРСИЯ 1.3</text>
+  <text x="146" y="350" fill="#c5d0e7" font-family="Arial,sans-serif" font-size="25">Расписание  ·  Оценки  ·  Задания  ·  Напоминания</text>
+</svg>
